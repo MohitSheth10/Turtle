@@ -13,3 +13,5 @@ You need Python 3. The `turtle` module comes with it.
 ```bash
 python "turtle in turtle module.py"
 ```
+
+The drawing opens in its own window, so run it on a computer with a display.
